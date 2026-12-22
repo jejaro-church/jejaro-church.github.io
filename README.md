@@ -30,11 +30,8 @@ npm run build    # 배포용 파일을 dist/ 에 만듭니다
 
 처음 한 번만 저장소의 **Settings → Pages → Build and deployment → Source**를 **GitHub Actions**로 바꿔 주세요.
 
-사이트 주소는 저장소 위치에 따라 정해집니다.
+사이트 주소: https://jejaro-church.github.io/
 
-| 저장소 | 사이트 주소 |
-|---|---|
-| `levelup233/jejaro` | https://levelup233.github.io/jejaro/ |
-| `jejaro/church` (GitHub 계정 또는 조직 이름이 `jejaro`) | https://jejaro.github.io/church/ |
+저장소 이름이 `jejaro-church.github.io`라서 이 주소로 열립니다. 저장소 이름을 바꾸면 사이트 주소도 바뀝니다.
 
 빌드가 상대 경로(`base: './'`)로 되어 있어서, 어느 저장소에 올려도 코드를 고칠 필요는 없습니다.
