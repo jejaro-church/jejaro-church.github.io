@@ -12,6 +12,7 @@
   photo: new URL('./assets/pastor.jpg', import.meta.url).href,
   ```
 - **첫 화면 사진**: `src/assets/hero.jpg`를 같은 이름의 새 사진으로 바꾸면 됩니다.
+- **지도**: '오시는 길'의 카카오맵은 `public/map.html`에 있습니다. `data.js`의 주소를 바꿔도 지도는 따라 바뀌지 않으니, 이사하면 이 파일 안의 안내대로 약도 소스를 새로 만들어 바꾸세요.
 
 ## 내 컴퓨터에서 실행
 

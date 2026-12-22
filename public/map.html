@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>제자로교회 위치 지도</title>
+    <!--
+      '오시는 길'에 들어가는 카카오맵 약도입니다. src/App.jsx의 Visit에서 iframe으로 불러옵니다.
+      카카오 스크립트가 document.write를 써서 React 안에 직접 넣을 수 없어 따로 두었습니다.
+
+      교회 위치가 바뀌면: map.kakao.com에서 교회 검색 → 약도 → 소스 생성하기 →
+      새 소스의 timestamp와 key로 아래 값을 바꾸세요. (timestamp는 두 곳: div의 id, 스크립트)
+    -->
+    <style>
+      html, body { height: 100%; margin: 0; overflow: hidden; }
+      /* 카카오가 넣는 고정 크기 대신 지도 영역을 꽉 채웁니다. */
+      .root_daum_roughmap { display: flex; flex-direction: column; width: 100% !important; height: 100% !important; }
+      .root_daum_roughmap .wrap_map { flex: 1 1 0; width: 100% !important; height: auto !important; min-height: 0; }
+      .root_daum_roughmap .map { position: absolute !important; inset: 0; width: auto !important; height: auto !important; }
+      .root_daum_roughmap .wrap_controllers { flex: none; }
+    </style>
+  </head>
+  <body>
+    <div id="daumRoughmapContainer1797935723028" class="root_daum_roughmap root_daum_roughmap_landing"></div>
+    <script charset="UTF-8" class="daum_roughmap_loader_script" src="https://t1.kakaocdn.net/kakaomapweb/roughmap/loader/prod/roughmapLoader.js"></script>
+    <script charset="UTF-8">
+      var lander = new daum.roughmap.Lander({
+        "timestamp": "1797935723028",
+        "key": "76ahtp4a2nt",
+        "mapWidth": "640",
+        "mapHeight": "360"
+      });
+      lander.render();
+
+      // 화면 크기가 바뀌면 지도를 다시 맞추고 교회를 가운데에 둡니다.
+      window.addEventListener('resize', function () {
+        if (!lander.jsMap) return;
+        lander.jsMap.relayout();
+        lander.jsMap.setCenter(lander.getMapCenter());
+      });
+    </script>
+  </body>
+</html>

@@ -292,9 +292,8 @@ function Visit() {
         <div className="visit__map">
           <iframe
             title="제자로교회 위치 지도"
-            src={`https://maps.google.com/maps?q=${q}&z=17&output=embed`}
+            src="./map.html"
             loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
           />
         </div>
       </div>
