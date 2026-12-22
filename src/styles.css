@@ -205,6 +205,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 .faith__para { font-size: 15.5px; line-height: 1.95; color: var(--text-2); }
 .faith__para + .faith__para { margin-top: 20px; }
 .disciple__card { padding: 28px 0; border-top: 1px solid var(--line); }
+@media (max-width: 767px) {
+  .disciple__card:first-child { padding-top: 0; border-top: 0; }
+}
 .disciple__card h3, .life__item h3 { font-family: var(--serif); font-weight: 500; font-size: 24px; }
 .disciple__card h3 span { font-size: 0.6em; font-weight: 300; color: var(--muted); letter-spacing: 0.04em; }
 .verse { margin-top: 14px; font-size: 14px; line-height: 1.8; color: var(--text-2); }
@@ -303,7 +306,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* Footer */
 .footer { background: var(--bg-3); border-top: 1px solid var(--line); font-size: 13px; line-height: 1.8; color: var(--muted); }
-.footer__inner { padding-top: 32px; padding-bottom: 28px; }
+.footer__inner { padding-top: 32px; padding-bottom: 56px; }
 .lockup { display: flex; align-items: center; gap: 12px; }
 .lockup .mark { width: 48px; height: 48px; flex: none; }
 .lockup__text { display: inline-flex; flex-direction: column; line-height: 1.15; white-space: nowrap; }
