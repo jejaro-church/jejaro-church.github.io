@@ -306,7 +306,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* Footer */
 .footer { background: var(--bg-3); border-top: 1px solid var(--line); font-size: 13px; line-height: 1.8; color: var(--muted); }
-.footer__inner { padding-top: 32px; padding-bottom: 56px; }
+.footer__inner { padding-top: 32px; padding-bottom: 84px; }
 .lockup { display: flex; align-items: center; gap: 12px; }
 .lockup .mark { width: 48px; height: 48px; flex: none; }
 .lockup__text { display: inline-flex; flex-direction: column; line-height: 1.15; white-space: nowrap; }
