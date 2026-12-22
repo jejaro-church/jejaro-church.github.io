@@ -363,7 +363,8 @@ export default function App() {
         <Pastor desktop={desktop} />
         <Vision />
         <Community desktop={desktop} />
-        <News />
+        {/* 교회 소식 영역: 다시 보이게 하려면 아래 줄의 주석 표시를 지우세요. */}
+        {/* <News /> */}
         <Visit />
       </main>
       <Footer />
