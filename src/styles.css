@@ -158,7 +158,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* Pastor */
 .pastor { margin-top: 64px; border-top: 1px solid var(--line); }
-.pastor__inner { padding-top: 56px; padding-bottom: 8px; display: flex; flex-direction: column; }
+.pastor__inner { padding-top: 56px; padding-bottom: 40px; display: flex; flex-direction: column; }
 .pastor__photo {
   order: 2; margin-top: 24px; aspect-ratio: 4 / 5; overflow: hidden;
   display: flex; align-items: center; justify-content: center;
@@ -172,10 +172,10 @@ ul { margin: 0; padding: 0; list-style: none; }
 .pastor__name { order: 1; margin-top: 12px; font-size: 38px; }
 .pastor__name span { font-size: 0.5em; color: var(--muted); }
 .pastor__message { order: 3; margin-top: 28px; }
-.bio { order: 4; margin-top: 32px; border-top: 1px solid var(--line); }
+.bio { order: 4; margin-top: 32px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .bio__toggle { width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 16px 0; border: 0; background: transparent; color: var(--text); cursor: pointer; font-size: 15px; }
 .bio__label { font-size: 13px; letter-spacing: 0.08em; color: var(--muted); padding: 18px 0 6px; }
-.bio__list { margin-bottom: 8px; font-size: 14px; }
+.bio__list { padding-bottom: 6px; font-size: 14px; }
 .bio__list li { padding: 10px 0; border-top: 1px solid var(--line-2); }
 .bio__list .is-accent { color: var(--gold); }
 @media (min-width: 768px) {
@@ -185,13 +185,13 @@ ul { margin: 0; padding: 0; list-style: none; }
   .pastor__text { display: block; flex: 1.3 1 480px; min-width: 0; }
   .pastor__name { margin-top: 16px; font-size: clamp(40px, 4.4vw, 60px); }
   .pastor__message { margin-top: 32px; font-size: 17px; line-height: 1.95; max-width: 640px; }
-  .bio { margin-top: 40px; }
-  .bio__list { font-size: 15px; }
+  .bio { margin-top: 40px; border-bottom: 0; }
+  .bio__list { padding-bottom: 0; font-size: 15px; }
   .bio__list li { border-top: 0; border-bottom: 1px solid var(--line-2); }
 }
 
 /* Vision */
-.vision { margin-top: 64px; background: var(--bg-2); }
+.vision { background: var(--bg-2); }
 .vision__inner { padding-top: 56px; padding-bottom: 48px; }
 .vision .display { margin-top: 12px; font-size: 34px; }
 .vision__tabs { margin-top: 28px; display: flex; border-bottom: 1px solid var(--line); }
@@ -222,7 +222,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .life__item .body { margin-top: 14px; }
 .life__item .verse { color: var(--muted); font-size: 13px; }
 @media (min-width: 768px) {
-  .vision { margin-top: 0; }
   .vision__inner { padding-top: 112px; padding-bottom: 120px; text-align: center; }
   .vision .eyebrow { font-size: 13px; }
   .vision .display { margin-top: 16px; font-size: 48px; }
