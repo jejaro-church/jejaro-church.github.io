@@ -332,9 +332,7 @@ function Footer() {
           <div className="footer__copy">©{church.since} {church.englishName}.<span className="only-desktop"> All rights reserved.</span></div>
           <div>주소 : {church.address}</div>
           <div>신앙상담 : <a href={`mailto:${church.email}`} className="underline">{church.email}</a></div>
-          <div className="footer__links">
-            <External href={church.youtube}>유튜브</External>
-          </div>
+          <div>유튜브 : <External href={church.youtube} className="underline">{church.youtubeHandle}</External></div>
         </div>
         <div className="footer__offering">
           <div className="label">온라인헌금</div>
