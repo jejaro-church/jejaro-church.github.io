@@ -98,7 +98,7 @@ function Word() {
         <div className="eyebrow">말씀</div>
         <h2 className="display">주일 말씀을<br />영상으로 만나보세요</h2>
         <p className="muted small">제자로교회 유튜브 채널 · {church.youtubeHandle}</p>
-        <p className="body">주일예배 설교와 교회 소식을 유튜브 채널에 올리고 있습니다. 예배에 함께하지 못한 주에도 말씀 앞에 머물 수 있어요.</p>
+        <p className="body">주일예배 설교와 교회 소식을 유튜브 채널에 올리고 있습니다.<br className="only-desktop" /> 예배에 함께하지 못한 주에도 말씀 앞에 머물 수 있어요.</p>
         <div className="btn-row">
           <External href={church.youtube} className="btn btn--solid"><span className="only-desktop">유튜브&nbsp;</span>채널 바로가기</External>
           <External href={`${church.youtube}?sub_confirmation=1`} className="btn">구독하기</External>
