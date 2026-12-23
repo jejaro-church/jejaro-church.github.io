@@ -30,7 +30,7 @@ export const pastor = {
   title: '목사',
   // 목사님 사진을 src/assets 에 넣고 아래처럼 연결하세요. 비워 두면 로고가 대신 보입니다.
   // 예: photo: new URL('./assets/pastor.jpg', import.meta.url).href,
-  photo: null,
+  photo: new URL('./assets/pastor.jpg', import.meta.url).href,
   message: [
     '제자로교회는 마지막 때에 예수님의 다시 오실 길을 예비하며,',
     '가서 모든 민족을 제자로 삼고 하나님의 말씀을 지켜 행하며,',
