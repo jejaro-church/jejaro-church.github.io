@@ -349,5 +349,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .word__thumb {
   background: url('../src/assets/thumb.png') no-repeat 0 0;
   background-size: 100% 100%;
+  border-radius: 12px;
 }
 .word__handle {opacity: 0;}
