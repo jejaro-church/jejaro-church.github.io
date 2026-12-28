@@ -345,3 +345,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 .word__thumb:focus-visible .word__play {
   transform: translate(-50%, -50%) scale(1.1);
 }
+
+.word__thumb {
+  background: url('../src/assets/thumb.png') no-repeat 0 0;
+  background-size: 100% 100%;
+}
+.word__handle {opacity: 0;}
