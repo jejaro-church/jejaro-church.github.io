@@ -45,7 +45,16 @@ function Header() {
   return (
     <header className="header">
       <div className="wrap header__inner">
-        <a href="#top" className="header__logo">제 자 로 교 회</a>
+        <span className="brand-name">
+          <a href="#top" className="header__logo">
+            <span className="brand-name__sub" aria-label="기독교대한감리회">
+            {[...'기독교대한감리회'].map((c, i) => (
+              <span key={i} aria-hidden="true">{c}</span>
+            ))}
+          </span>
+            제 자 로 교 회
+          </a>
+        </span>
         <nav aria-label="주 메뉴" className="header__nav">
           {NAV.map(([label, href]) => (
             <a key={href} href={href}>{label}</a>
@@ -86,7 +95,7 @@ function Worship() {
           </div>
         ))}
       </div>
-      <p className="worship__note">모든 예배는 본당에서 드립니다</p>
+      <p className="worship__note">모든 예배는 본당에서 드립니다.</p>
     </section>
   );
 }
@@ -153,8 +162,8 @@ function Pastor({ desktop }) {
 }
 
 function Vision() {
-  const [tab, setTab] = useState('faith');
-  const tabs = [['faith', 'FAITH'], ['disciple', 'DISCIPLE'], ['life', 'LIFE']];
+  const [tab, setTab] = useState('life');
+  const tabs = [['life', 'LIFE'], ['disciple', 'DISCIPLE'], ['faith', 'FAITH']];
   return (
     <section className="vision" id="vision">
       <div className="wrap vision__inner">

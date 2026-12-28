@@ -326,3 +326,22 @@ ul { margin: 0; padding: 0; list-style: none; }
   .footer__offering { flex: 0 1 360px; margin-top: 0; padding-top: 0; padding-left: 28px; border-top: 0; border-left: 1px solid var(--line-2); }
   .footer__account { justify-content: flex-start; font-size: 18px; }
 }
+
+.brand-name { display: inline-flex; flex-direction: column; line-height: 1.2; white-space: nowrap; }
+.brand-name__sub { display: flex; justify-content: space-between; font-size: 0.55em; opacity: 0.8; padding: 0 2px;}
+
+.word__play {position: absolute; top: 50%; left: 50%; width: 68px; height: 48px; border-radius: 12px; background: #ff0000; transform: translate(-50%, -50%); transition: transform 0.2s; border: 0;}
+.word__play::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 27px;
+  border-style: solid;
+  border-width: 10px 0 10px 18px;
+  border-color: transparent transparent transparent #fff;
+  transform: translateY(-50%);
+}
+.word__thumb:hover .word__play,
+.word__thumb:focus-visible .word__play {
+  transform: translate(-50%, -50%) scale(1.1);
+}
